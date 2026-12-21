@@ -139,6 +139,7 @@ The free starter is one lightweight fitness-studio page. The full kit is a **4-i
 - **Café & bakery starter** — [github.com/big140730/local-shop-onepage-html-starter](https://github.com/big140730/local-shop-onepage-html-starter) · [live demo](https://big140730.github.io/local-shop-onepage-html-starter/)
 - **Beauty shop starter** — nail, lash & beauty studio with a service price list, booking form and map placeholder: [github.com/big140730/beauty-shop-onepage-starter](https://github.com/big140730/beauty-shop-onepage-starter) · [live demo](https://big140730.github.io/beauty-shop-onepage-starter/)
 - **Fitness studio starter (this repo)** — pilates & strength studio with a weekly timetable, membership pricing and free trial form: [github.com/big140730/fitness-studio-onepage-starter](https://github.com/big140730/fitness-studio-onepage-starter) · [live demo](https://big140730.github.io/fitness-studio-onepage-starter/)
+- **Mobile invitation starter** — wedding / party / shop-opening invite with a live D-day countdown, timeline, gallery, address & gift copy buttons and RSVP form: [github.com/big140730/mobile-invite-onepage-starter](https://github.com/big140730/mobile-invite-onepage-starter) · [live demo](https://big140730.github.io/mobile-invite-onepage-starter/)
 
 ## Topics
 
@@ -158,4 +159,4 @@ Fonts are loaded from Google Fonts under the SIL Open Font License 1.1 (Bricolag
 
 ---
 
-Made by [Hanjang Studio](https://bigdreamer52.gumroad.com/) · [Get the full 4-in-1 kit — $19](https://bigdreamer52.gumroad.com/l/local-shop-invite-html-kit) · [Café & bakery free starter](https://github.com/big140730/local-shop-onepage-html-starter) · [Beauty shop free starter](https://github.com/big140730/beauty-shop-onepage-starter)
+Made by [Hanjang Studio](https://bigdreamer52.gumroad.com/) · [Get the full 4-in-1 kit — $19](https://bigdreamer52.gumroad.com/l/local-shop-invite-html-kit) · [Café & bakery free starter](https://github.com/big140730/local-shop-onepage-html-starter) · [Beauty shop free starter](https://github.com/big140730/beauty-shop-onepage-starter) · [Mobile invitation free starter](https://github.com/big140730/mobile-invite-onepage-starter)
